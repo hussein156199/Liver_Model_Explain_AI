@@ -1,0 +1,15 @@
+opencv-python
+pytesseract
+pydantic
+fastapi
+uvicorn
+pandas
+scikit-learn
+shap
+joblib
+numpy
+xgboost
+lightgbm
+catboost
+matplotlib
+ipython

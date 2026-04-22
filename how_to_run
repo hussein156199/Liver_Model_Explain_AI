@@ -1,0 +1,5 @@
+To Run app -->
+in (.venu) cmd -->        uvicorn app:app --reload
+
+To Run app2 -->
+in (.venu) cmd -->         uvicorn app2:app --reload
